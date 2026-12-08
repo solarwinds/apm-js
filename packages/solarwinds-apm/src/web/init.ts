@@ -3,6 +3,8 @@ Copyright SolarWinds Worldwide, LLC.
 SPDX-License-Identifier: Apache-2.0
 */
 
+// oxlint-disable typescript/no-deprecated
+
 import { context, diag, metrics, propagation, trace, logs } from "@opentelemetry/api"
 import { ZoneContextManager } from "@opentelemetry/context-zone"
 import { CompositePropagator, W3CBaggagePropagator } from "@opentelemetry/core"

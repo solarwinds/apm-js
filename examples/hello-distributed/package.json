@@ -10,6 +10,6 @@
 		"solarwinds-apm": "workspace:^"
 	},
 	"devDependencies": {
-		"concurrently": "^10.0.7"
+		"concurrently": "^10.1.0"
 	}
 }

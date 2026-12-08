@@ -3,6 +3,8 @@ Copyright SolarWinds Worldwide, LLC.
 SPDX-License-Identifier: Apache-2.0
 */
 
+// oxlint-disable typescript/no-deprecated
+
 import { type Instrumentation } from "@opentelemetry/instrumentation"
 import { type InstrumentationConfigMap } from "@solarwinds-apm/instrumentations/web"
 import * as v from "valibot"
