@@ -42,6 +42,7 @@ export default defineConfig({
 		"import/no-cycle": "warn",
 		"import/no-unassigned-import": "off",
 		"promise/always-return": "off",
+		"typescript/no-unsafe-class-instance-assignment": "off",
 	},
 	overrides: [
 		{
@@ -77,6 +78,7 @@ export default defineConfig({
 				"typescript/consistent-return": "off",
 				"typescript/no-empty-object-type": "off",
 				"typescript/no-non-null-assertion": "off",
+				"typescript/no-unsafe-class-instance-assignment": "off",
 				"typescript/no-unsafe-type-assertion": "off",
 				"typescript/prefer-literal-enum-member": "off",
 			},

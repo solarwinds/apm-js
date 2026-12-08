@@ -7,7 +7,7 @@
 	"dependencies": {
 		"@opentelemetry/api": "^1.10.0",
 		"express": "^5.3.0",
-		"mysql2": "^3.24.6",
+		"mysql2": "^3.26.1",
 		"solarwinds-apm": "workspace:^",
 		"winston": "^3.18.3"
 	}

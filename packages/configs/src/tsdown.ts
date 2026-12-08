@@ -11,6 +11,7 @@ export default defineConfig({
 	dts: { sourcemap: true },
 	minify: { mangle: { keepNames: true } },
 	nodeProtocol: true,
+	outputOptions: { strict: true },
 	exports: {
 		inlinedDependencies: false,
 	},
