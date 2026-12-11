@@ -30,7 +30,7 @@ catalog:
   "@opentelemetry/sdk-logs": ^3.1.2
 
   "@types/node": ^22.20.7
-  oxfmt: ^0.81.0
+  oxfmt: ^0.82.0
   oxlint: ^1.96.0
   oxlint-tsgolint: ~7.0.2009
   tsdown: ^0.23.8
