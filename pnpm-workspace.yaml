@@ -19,14 +19,14 @@ catalog:
   "@opentelemetry/sdk-trace": ^3.1.2
 
   # Experimental SDK components
-  "@opentelemetry/instrumentation": ^0.302.0
-  "@opentelemetry/exporter-logs-otlp-proto": ^0.302.0
-  "@opentelemetry/exporter-metrics-otlp-proto": ^0.302.0
-  "@opentelemetry/exporter-trace-otlp-proto": ^0.302.0
-  "@opentelemetry/instrumentation-grpc": ^0.302.0
-  "@opentelemetry/instrumentation-http": ^0.302.0
-  "@opentelemetry/opentelemetry-browser-detector": ^0.302.0
-  "@opentelemetry/otlp-exporter-base": ^0.302.0
+  "@opentelemetry/instrumentation": ^0.303.0
+  "@opentelemetry/exporter-logs-otlp-proto": ^0.303.0
+  "@opentelemetry/exporter-metrics-otlp-proto": ^0.303.0
+  "@opentelemetry/exporter-trace-otlp-proto": ^0.303.0
+  "@opentelemetry/instrumentation-grpc": ^0.303.0
+  "@opentelemetry/instrumentation-http": ^0.303.0
+  "@opentelemetry/opentelemetry-browser-detector": ^0.303.0
+  "@opentelemetry/otlp-exporter-base": ^0.303.0
   "@opentelemetry/sdk-logs": ^3.1.2
 
   "@types/node": ^22.20.7
