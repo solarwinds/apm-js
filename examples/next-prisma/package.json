@@ -23,6 +23,6 @@
 		"@types/react": "^19.3.3",
 		"oxlint": "^1.96.0",
 		"prisma": "^7.10.1",
-		"typescript": "~7.0.2"
+		"typescript": "~7.1.2"
 	}
 }
